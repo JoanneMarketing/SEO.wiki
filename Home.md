@@ -16,7 +16,7 @@ As an individual, Egor values initiative, a trait that has undoubtedly played a 
 
 A Driven Life
 
-Being an entrepreneur, [Egor Abramov](https://businessinthenews.co.uk/2024/02/07/focus-on-egor-abramov-businessman-and-founder-of-the-fort-ross-seed-fund/) values initiative in others. He appreciates individuals who exhibit a proactive and energetic approach, taking the initiative to bring about positive change, improve situations, and contribute actively to their endeavors. This quality aligns with Egor's own passionate and determined nature, reflecting his preference for individuals who share a drive for progress and innovation.
+Being an entrepreneur, Egor Abramov values initiative in others. He appreciates individuals who exhibit a proactive and energetic approach, taking the initiative to bring about positive change, improve situations, and contribute actively to their endeavors. This quality aligns with Egor's own passionate and determined nature, reflecting his preference for individuals who share a drive for progress and innovation.
 
 In a reflective moment, Egor Alexandrovich Abramov acknowledges determination as his main character trait, embodying the tenacity that propels him forward. His life rule, "Never stop there, movement is life," encapsulates the essence of a man who thrives on progress and continuous evolution.
 
